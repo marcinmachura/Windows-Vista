@@ -1162,6 +1162,133 @@ height of the table to be ICON_SIZE + IMAGE_SIZE + spacing-rows = 24 + 125 + 10 
 }
 
 /* ===================================================================
+* Dialogs (Cinnamon 5.4+ / 6.x: .dialog, .dialog-button, ...)
+* ===================================================================*/
+
+.dialog {
+  font-size: 9.5pt;
+  border-radius: 2px;
+  border: none;
+  background-color: transparent;
+  border-image: url('menu-assets/dialog-background.png') 8;
+  color: black;
+  padding: 24px 30px;
+}
+
+.dialog .dialog-content-box {
+  margin-top: 8px;
+  margin-bottom: 16px;
+  spacing: 24px;
+  max-width: 28em;
+}
+
+.dialog .dialog-button-box {
+  spacing: 10px;
+}
+
+.dialog .dialog-button,
+.dialog .dialog-button:default,
+.dialog .dialog-button:destructive-action {
+  font-size: 9.5pt;
+  font-weight: normal;
+  color: black;
+  background-color: transparent;
+  box-shadow: none;
+  border-radius: 3px;
+  border-image: url('buttons/button.png') 5;
+  padding: 5px 24px;
+}
+
+.dialog .dialog-button:hover,
+.dialog .dialog-button:hover:default,
+.dialog .dialog-button:hover:destructive-action {
+  color: black;
+  background-color: transparent;
+  border-image: url('buttons/button-hover.png') 5;
+}
+
+.dialog .dialog-button:focus,
+.dialog .dialog-button:focus:default,
+.dialog .dialog-button:focus:destructive-action {
+  color: black;
+  background-color: transparent;
+  box-shadow: none;
+  border-image: url('buttons/button-focused.png') 5;
+}
+
+.dialog .dialog-button:focus:hover,
+.dialog .dialog-button:focus:hover:default,
+.dialog .dialog-button:focus:hover:destructive-action {
+  border-image: url('buttons/button-focused-prelight.png') 5;
+}
+
+.dialog .dialog-button:active,
+.dialog .dialog-button:checked,
+.dialog .dialog-button:active:default,
+.dialog .dialog-button:checked:default,
+.dialog .dialog-button:active:destructive-action,
+.dialog .dialog-button:checked:destructive-action {
+  color: black;
+  background-color: transparent;
+  border-image: url('buttons/button-focused-pressed.png') 5;
+}
+
+.dialog .dialog-button:insensitive,
+.dialog .dialog-button:insensitive:default,
+.dialog .dialog-button:insensitive:destructive-action {
+  color: rgb(120, 120, 120);
+  background-color: transparent;
+  border-image: url('buttons/button-insensitive.png') 5;
+}
+
+.message-dialog-content {
+  spacing: 12px;
+}
+
+.message-dialog-content .message-dialog-title {
+  font-size: 12pt;
+  font-weight: bold;
+  color: #003399;
+  text-align: center;
+}
+
+.message-dialog-content .message-dialog-description,
+.message-dialog-content .message-dialog-caption {
+  font-size: 9.5pt;
+  color: black;
+  text-align: center;
+}
+
+.dialog-list {
+  spacing: 12px;
+}
+
+.dialog-list .dialog-list-title {
+  font-weight: bold;
+  color: black;
+  text-align: center;
+}
+
+.end-session-dialog .dialog-list .dialog-list-title {
+  color: black;
+  background-color: #fff8c4;
+  border: 1px solid #e3c96b;
+  border-radius: 2px;
+  padding: 6px;
+  margin: 4px 0;
+}
+
+.dialog-list .dialog-list-item .dialog-list-item-title {
+  font-weight: bold;
+  color: black;
+}
+
+.dialog-list .dialog-list-item .dialog-list-item-description {
+  font-size: 8.5pt;
+  color: #444444;
+}
+
+/* ===================================================================
 * Run dialog
 * ===================================================================*/
 
@@ -2482,4 +2609,138 @@ The colour parameters are red, green, blue, and transparency or a name */
 .starkmenu-lockscreen-button-selected {
   padding-bottom: 4px;
   border-image: url('buttons/lock-hover.png') 4;
+}
+
+/* ===================================================================
+* Cinnamon 6.x menu (appmenu-*) - bright Vista style
+* ===================================================================*/
+
+/* Layout spacing: Cinnamon defaults scaled ~1.2x (font size unchanged) */
+.appmenu-category-button,
+.appmenu-category-button-greyed,
+.appmenu-category-button-selected,
+.appmenu-application-button,
+.appmenu-application-button-selected,
+.appmenu-sidebar-button {
+  padding: 7px;
+  spacing: 5px;
+}
+
+.appmenu-background .popup-menu-content {
+  padding: 0;
+}
+
+.appmenu-main-box {
+  spacing: 12px;
+}
+
+.appmenu-right-box {
+  spacing: 6px;
+  padding: 12px 12px;
+}
+
+.appmenu-categories-applications-box {
+  spacing: 18px;
+}
+
+.appmenu-categories-applications-box:top {
+  padding-top: 6px;
+}
+
+.appmenu-applications-box {
+  padding-right: 6px;
+}
+
+.appmenu-search-box {
+  spacing: 12px;
+}
+
+.appmenu-system-box {
+  spacing: 12px;
+}
+
+.appmenu-application-button-label,
+.appmenu-category-button-label {
+  padding: 0;
+}
+
+.appmenu-search-entry-icon {
+  icon-size: 1.091em;
+}
+
+.appmenu-sidebar {
+  padding: 12px 0px;
+  color: black;
+  background-color: #ffffff;
+  background-gradient-direction: vertical;
+  background-gradient-start: #ffffff;
+  background-gradient-end: #e9eef5;
+  border: 1px solid #94a1b6;
+  border-radius: 3px;
+}
+
+.appmenu-sidebar-user-box,
+.appmenu-sidebar-user-box StLabel {
+  color: black;
+}
+
+.appmenu-sidebar-button {
+  padding: 4px 7px;
+  margin: 0 12px;
+  color: black;
+  border: none;
+  border-radius: 3px;
+}
+
+.appmenu-sidebar-button:hover {
+  color: black;
+  background-color: transparent;
+  border-image: url('menu-assets/hover.png') 5;
+}
+
+.appmenu-sidebar .appmenu-system-button,
+.appmenu-system-button {
+  padding: 10px;
+  border-radius: 9999px;
+  border: 1px solid #94a1b6;
+  background-color: #f2f5f9;
+}
+
+.appmenu-sidebar .appmenu-system-button-lock:hover,
+.appmenu-sidebar .appmenu-system-button-logout:hover,
+.appmenu-system-button-lock:hover,
+.appmenu-system-button-logout:hover {
+  background-color: #dbe8f7;
+}
+
+.appmenu-sidebar .appmenu-system-button-shutdown,
+.appmenu-system-button-shutdown {
+  background-color: #c01c28;
+}
+
+.appmenu-sidebar .appmenu-system-button-shutdown:hover,
+.appmenu-system-button-shutdown:hover {
+  background-color: #d61f2d;
+}
+
+.appmenu-application-button,
+.appmenu-category-button {
+  color: black;
+  border-radius: 3px;
+}
+
+.appmenu-application-button-selected,
+.appmenu-category-button-selected,
+.appmenu-category-button:hover {
+  color: black;
+  background-color: transparent;
+  border-image: url('menu-assets/hover.png') 5;
+}
+
+.appmenu-application-button-description {
+  color: #6d6d6d;
+}
+
+.appmenu-category-button-greyed {
+  color: #808080;
 }
